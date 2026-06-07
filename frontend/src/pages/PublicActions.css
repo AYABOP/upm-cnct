@@ -40,21 +40,6 @@
   outline-offset: 3px;
 }
 
-.public-action-btn.public-action-btn--assistant {
-  min-height: 44px;
-  padding: 0 18px;
-  border-radius: 14px;
-  background: rgba(255, 255, 255, 0.12);
-  border-color: rgba(148, 163, 184, 0.36);
-  box-shadow: 0 10px 24px rgba(15, 23, 42, 0.16);
-  color: #ffffff;
-}
-
-.public-action-btn.public-action-btn--assistant:hover {
-  background: rgba(255, 255, 255, 0.18);
-  box-shadow: 0 16px 32px rgba(15, 23, 42, 0.2);
-}
-
 .public-action-btn.public-action-btn--dashboard {
   min-height: 44px;
   padding: 0 18px;
