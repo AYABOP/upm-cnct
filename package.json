@@ -1,0 +1,34 @@
+{
+  "name": "upm-backend",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "dashboard": "node dashboard-standalone.js",
+    "dashboard:standalone": "node dashboard-standalone.js",
+    "init:dev-classroom": "node scripts/create-dev-classroom.js",
+    "init:roles": "node init-roles.js",
+    "init:schema": "node init-schema.js",
+    "init:security": "node init-security.js",
+    "init:super-admin": "node init-super-admin.js",
+    "start": "node index.js",
+    "start:prod": "node index.js",
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "dependencies": {
+    "bcryptjs": "^3.0.3",
+    "cors": "^2.8.6",
+    "express": "^5.2.1",
+    "express-rate-limit": "^8.4.0",
+    "helmet": "^8.1.0",
+    "jsonwebtoken": "^9.0.3",
+    "morgan": "^1.10.1",
+    "parse-dashboard": "^9.1.1",
+    "parse-server": "^9.8.0",
+    "socket.io": "^4.8.3"
+  }
+}

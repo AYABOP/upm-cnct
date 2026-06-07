@@ -1,0 +1,288 @@
+[
+  {
+    "categorie": "sante",
+    "patterns": [
+      "Quelles formations sante existe a l'UPM ?",
+      "Quels programmes sante propose l'UPM ?",
+      "Filieres sante UPM",
+      "Programmes medecine UPM",
+      "Domaines sante"
+    ],
+    "reponse": "L'UPM propose medecine, pharmacie, medecine dentaire, sciences de la sante et ingenierie biomedicale."
+  },
+  {
+    "categorie": "frais",
+    "patterns": [
+      "Quels sont les frais de medecine ?",
+      "Combien coute medecine ?",
+      "Prix medecine UPM",
+      "Tarif medecine",
+      "Frais medecine"
+    ],
+    "reponse": "Les frais de medecine sont de 125 000 MAD par an."
+  },
+  {
+    "categorie": "frais",
+    "patterns": [
+      "Quels sont les frais de pharmacie ?",
+      "Combien coute pharmacie ?",
+      "Prix pharmacie UPM",
+      "Tarif pharmacie",
+      "Frais pharmacie"
+    ],
+    "reponse": "Les frais de pharmacie sont de 110 000 MAD par an."
+  },
+  {
+    "categorie": "frais",
+    "patterns": [
+      "Quels sont les frais de medecine dentaire ?",
+      "Combien coute medecine dentaire ?",
+      "Prix dentaire UPM",
+      "Tarif medecine dentaire",
+      "Frais dentiste"
+    ],
+    "reponse": "Les frais de medecine dentaire sont de 110 000 MAD par an."
+  },
+  {
+    "categorie": "ingenierie",
+    "patterns": [
+      "Quelles filieres ingenierie existe ?",
+      "Programmes ingenierie",
+      "Filieres informatique UPM",
+      "Est-ce que l'UPM propose l'intelligence artificielle ?",
+      "Cybersecurite UPM"
+    ],
+    "reponse": "L'UPM propose genie informatique, developpement web et mobile, intelligence artificielle, reseaux et cybersecurite, genie industriel et data & digital."
+  },
+  {
+    "categorie": "architecture",
+    "patterns": [
+      "Quelles filieres architecture existe ?",
+      "UPM architecture",
+      "Programme architecture",
+      "Urbanisme UPM",
+      "Design des espaces"
+    ],
+    "reponse": "L'ecole d'architecture de l'UPM propose architecture, urbanisme et design des espaces."
+  },
+  {
+    "categorie": "business",
+    "patterns": [
+      "Quelles filieres business existe ?",
+      "Management UPM",
+      "Programmes business",
+      "Commerce international",
+      "Marketing UPM"
+    ],
+    "reponse": "Le pole Business & Gouvernance propose management, finance, marketing, commerce international, gestion, entrepreneuriat et ressources humaines."
+  },
+  {
+    "categorie": "tourisme",
+    "patterns": [
+      "Quelles filieres tourisme existe ?",
+      "Hotellerie UPM",
+      "Management touristique",
+      "Evenementiel UPM",
+      "Restauration UPM"
+    ],
+    "reponse": "Le pole tourisme et hotellerie propose hotellerie internationale, management touristique, evenementiel et restauration."
+  },
+  {
+    "categorie": "sport",
+    "patterns": [
+      "Quelles filieres sport existe ?",
+      "Management du sport",
+      "Marketing sportif",
+      "Gestion evenements sportifs",
+      "Sport UPM"
+    ],
+    "reponse": "Le pole sport propose management du sport, marketing sportif et gestion d'evenements sportifs."
+  },
+  {
+    "categorie": "digital",
+    "patterns": [
+      "Quelles filieres digital existe ?",
+      "Communication digitale",
+      "Audiovisuel UPM",
+      "Web marketing",
+      "Multimedia UPM"
+    ],
+    "reponse": "Le pole digital et audiovisuel propose strategie digitale, web marketing, audiovisuel, communication digitale et multimedia."
+  },
+  {
+    "categorie": "horaires",
+    "patterns": [
+      "Quels sont les horaires des cours ?",
+      "Horaires UPM",
+      "Quand commencent les cours ?",
+      "Heures des etudes",
+      "Emploi du temps"
+    ],
+    "reponse": "Les cours se deroulent generalement de 8h30 a 12h30 puis de 14h a 18h selon la filiere."
+  },
+  {
+    "categorie": "clubs",
+    "patterns": [
+      "Quels clubs existe a l'UPM ?",
+      "Vie etudiante UPM",
+      "Activites etudiantes",
+      "Evenements etudiants",
+      "Hackathons UPM"
+    ],
+    "reponse": "L'UPM organise des clubs etudiants, competitions sportives, hackathons, journees sante et evenements culturels."
+  },
+  {
+    "categorie": "admission",
+    "patterns": [
+      "Comment s'inscrire a l'UPM ?",
+      "Procedure inscription",
+      "Etapes inscription",
+      "Admission UPM",
+      "Comment faire l'inscription ?"
+    ],
+    "reponse": "La procedure comprend l'inscription en ligne, le depot du dossier, l'etude du dossier, les concours eventuels puis l'inscription finale."
+  },
+  {
+    "categorie": "documents",
+    "patterns": [
+      "Quels documents faut-il pour l'inscription ?",
+      "Documents admission",
+      "Pieces inscription",
+      "Dossier inscription",
+      "Quels papiers faut-il ?"
+    ],
+    "reponse": "Les documents demandes sont la CIN, les notes du bac, les releves de notes, les photos, le diplome du bac et parfois un certificat medical."
+  },
+  {
+    "categorie": "paiement",
+    "patterns": [
+      "Existe-t-il des facilites de paiement ?",
+      "Bourses UPM",
+      "Paiement plusieurs fois",
+      "Aides financieres",
+      "Financement etudes"
+    ],
+    "reponse": "L'UPM propose des facilites de paiement, des paiements en plusieurs fois, des bourses et des aides de financement bancaire."
+  },
+  {
+    "categorie": "general",
+    "patterns": [
+      "C'est quoi l'UPM ?",
+      "Presentation UPM",
+      "Informations generales UPM",
+      "Universite Privee de Marrakech",
+      "UPM Marrakech"
+    ],
+    "reponse": "L'UPM signifie Universite Privee de Marrakech. C'est une universite privee reconnue par l'Etat marocain, situee a Marrakech, qui propose des formations en sante, business, ingenierie, tourisme, sport, digital et executive programs."
+  },
+  {
+    "categorie": "contact",
+    "patterns": [
+      "Comment contacter l'UPM ?",
+      "Telephone UPM",
+      "Email UPM",
+      "Contact administration UPM",
+      "Coordonnees UPM"
+    ],
+    "reponse": "Vous pouvez contacter l'UPM au +212 5 24 48 70 00, par email a contact@upm.ac.ma, ou pour l'admission a admission@upm.ac.ma."
+  },
+  {
+    "categorie": "adresse",
+    "patterns": [
+      "Ou se trouve l'UPM ?",
+      "Adresse UPM",
+      "Localisation UPM",
+      "Ou est l'universite ?",
+      "Campus UPM Marrakech"
+    ],
+    "reponse": "L'UPM est situee a Marrakech, Km 13 Route d'Amizmiz, Route barrage Lalla Takerkoust, Marrakech, Maroc."
+  },
+  {
+    "categorie": "poles",
+    "patterns": [
+      "Quels sont les poles de formation ?",
+      "Quels poles existe a l'UPM ?",
+      "Domaines d'etudes UPM",
+      "Ples UPM",
+      "Facultes UPM"
+    ],
+    "reponse": "L'UPM dispose de plusieurs poles : Sante, Business & Gouvernance, Ingenierie & Innovation, Tourisme Hotellerie & Art de vivre, Sport, Digital Medias Arts & Culture, ainsi que des Executive Programs."
+  },
+  {
+    "categorie": "langues",
+    "patterns": [
+      "Quelles sont les langues d'enseignement ?",
+      "Langues UPM",
+      "On etudie en francais ou en anglais ?",
+      "Langue des cours UPM",
+      "Cours en anglais UPM"
+    ],
+    "reponse": "Les formations de l'UPM sont enseignees principalement en francais, avec certains programmes ou modules disponibles en anglais selon la filiere."
+  },
+  {
+    "categorie": "diplomes",
+    "patterns": [
+      "Quels diplomes sont proposes ?",
+      "Diplomes UPM",
+      "Licence master ingenieur doctorat",
+      "Niveaux d'etudes UPM",
+      "Quel type de diplome a l'UPM ?"
+    ],
+    "reponse": "L'UPM propose selon les programmes des diplomes de Licence, Master, Ingenieur et Doctorat en medecine."
+  },
+  {
+    "categorie": "admission",
+    "patterns": [
+      "Quelles sont les conditions d'admission ?",
+      "Bac accepte UPM",
+      "Concours admission UPM",
+      "Admission bac etranger",
+      "Conditions pour s'inscrire"
+    ],
+    "reponse": "L'UPM accepte le bac marocain ou etranger. Certaines filieres demandent un concours ecrit et oral, et les programmes sante et ingenierie demandent generalement un bac scientifique ou technique."
+  },
+  {
+    "categorie": "frais",
+    "patterns": [
+      "Quels sont les frais de scolarite ?",
+      "Combien coutent les etudes a l'UPM ?",
+      "Prix UPM",
+      "Tarifs UPM",
+      "Frais de scolarite UPM"
+    ],
+    "reponse": "Les frais de scolarite varient selon le programme. Ils se situent generalement entre 30 000 DH et 64 000 DH par an pour plusieurs filieres. Pour un montant exact, il faut contacter l'administration ou le service admission."
+  },
+  {
+    "categorie": "vie_etudiante",
+    "patterns": [
+      "Y a-t-il une vie etudiante ?",
+      "Clubs etudiants UPM",
+      "Residence universitaire UPM",
+      "Restauration campus",
+      "Activites sur campus"
+    ],
+    "reponse": "L'UPM propose une vie etudiante avec clubs, sport, residence universitaire, restauration, mediatheque numerique et evenements universitaires."
+  },
+  {
+    "categorie": "services",
+    "patterns": [
+      "Quels services sont disponibles ?",
+      "Bibliotheque UPM",
+      "Laboratoires UPM",
+      "Stages et carriere",
+      "Hopital universitaire UPM"
+    ],
+    "reponse": "Parmi les services disponibles a l'UPM, on trouve la bibliotheque, le campus, les laboratoires, le centre carriere, l'accompagnement pour les stages, et pour le pole sante un hopital universitaire."
+  },
+  {
+    "categorie": "reseaux_sociaux",
+    "patterns": [
+      "Quels sont les reseaux sociaux de l'UPM ?",
+      "Instagram UPM",
+      "Facebook UPM",
+      "Site officiel UPM",
+      "Liens utiles UPM"
+    ],
+    "reponse": "Vous pouvez suivre l'UPM sur son site officiel https://upm.ac.ma, sur Instagram via @upmarrakech et sur Facebook via UPMarrakech."
+  }
+]

@@ -1,0 +1,82 @@
+@import url("https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Playfair+Display:wght@700;800&display=swap");
+
+.upm-contact-page {
+  min-height: 100vh;
+  background: #081426;
+  color: #ffffff;
+  font-family: "Inter", "Segoe UI", sans-serif;
+}
+
+.upm-contact-header {
+  position: fixed;
+  top: 0;
+  left: 0;
+  right: 0;
+  z-index: 40;
+  min-height: 78px;
+  padding: 12px 22px;
+  display: grid;
+  grid-template-columns: auto 1fr auto;
+  align-items: center;
+  gap: 20px;
+  background: rgba(11, 31, 58, 0.95);
+  border-bottom: 1px solid rgba(255, 255, 255, 0.08);
+  backdrop-filter: blur(10px);
+}
+
+.upm-contact-brand img { width: 122px; height: 50px; object-fit: cover; border-radius: 8px; }
+.upm-contact-nav { display: flex; justify-content: center; align-items: center; flex-wrap: wrap; gap: clamp(10px, 2vw, 26px); }
+.upm-contact-nav a { color: rgba(255, 255, 255, 0.92); font-weight: 600; transition: color 180ms ease; }
+.upm-contact-nav a:hover { color: #d4af37; }
+.upm-contact-actions { display: inline-flex; align-items: center; gap: 12px; }
+.upm-contact-login-link { color: rgba(255,255,255,0.9); font-weight: 600; }
+
+.upm-contact-hero { min-height: 70vh; position: relative; overflow: hidden; padding-top: 78px; }
+.upm-contact-hero-bg, .upm-contact-hero-overlay { position: absolute; inset: 0; }
+.upm-contact-hero-bg { width: 100%; height: 100%; object-fit: cover; }
+.upm-contact-hero-overlay { background: rgba(11, 31, 58, 0.62); }
+.upm-contact-hero-content { position: relative; z-index: 1; min-height: calc(70vh - 78px); width: 100%; padding: 42px 24px; display: grid; align-content: center; justify-items: center; text-align: center; gap: 18px; }
+.upm-contact-badge { min-height: 36px; padding: 0 16px; border-radius: 999px; border: 1px solid rgba(212,175,55,0.7); background: rgba(212,175,55,0.1); color: #d4af37; letter-spacing: 0.15em; text-transform: uppercase; font-size: 0.72rem; font-weight: 700; display: inline-flex; align-items: center; }
+.upm-contact-hero-content h1 { margin: 0; color: #fff; font-family: "Playfair Display", Georgia, serif; font-size: clamp(2.2rem, 5vw, 4.4rem); line-height: 1.05; }
+.upm-contact-hero-content p { margin: 0; max-width: 980px; color: #d8e1f5; line-height: 1.6; font-size: clamp(1rem, 1.6vw, 1.35rem); }
+.upm-contact-cta { margin-top: 10px; min-height: 50px; padding: 0 30px; border-radius: 12px; background: #d4af37; color: #1c2b4c; font-weight: 700; display: inline-flex; align-items: center; transition: transform 180ms ease, filter 180ms ease; }
+.upm-contact-cta:hover { transform: translateY(-1px); filter: brightness(1.05); }
+
+.upm-site-footer { background: #081426; border-top: 1px solid rgba(255,255,255,0.09); }
+.upm-footer-grid { width: 100%; display: grid; grid-template-columns: 1.35fr 1fr 1fr 1fr; gap: 34px; padding: 44px 24px 30px; }
+.upm-footer-brand { display: grid; grid-template-columns: auto 1fr; align-items: center; gap: 12px; }
+.upm-footer-brand img { width: 56px; height: 56px; object-fit: cover; border-radius: 999px; border: 1px solid rgba(255,255,255,0.24); }
+.upm-footer-brand strong { display: block; color: #fff; font-family: "Playfair Display", Georgia, serif; font-size: 2rem; }
+.upm-footer-brand span { color: #d5def3; }
+.upm-footer-description { margin: 18px 0 0; color: #b8c6e0; line-height: 1.65; }
+.upm-footer-socials { margin-top: 18px; display: flex; gap: 10px; }
+.upm-footer-socials a { width: 36px; height: 36px; border-radius: 999px; display: inline-flex; align-items: center; justify-content: center; border: 1px solid rgba(255,255,255,0.16); color: #f2f5ff; transition: background-color 180ms ease, border-color 180ms ease, transform 180ms ease; }
+.upm-footer-socials a:hover { background: rgba(212,175,55,0.18); border-color: rgba(212,175,55,0.5); transform: translateY(-1px); }
+.upm-footer-col h3 { margin: 0 0 16px; color: #d4af37; letter-spacing: 0.12em; font-size: 0.92rem; }
+.upm-footer-col ul { margin: 0; padding: 0; list-style: none; display: grid; gap: 11px; }
+.upm-footer-col li, .upm-footer-col a { color: #d8e0f2; line-height: 1.5; }
+.upm-footer-col a { transition: color 180ms ease; }
+.upm-footer-col a:hover { color: #d4af37; }
+.upm-footer-service-row { display: grid; grid-template-columns: auto 1fr; gap: 9px; align-items: start; }
+.upm-footer-list-icon { color: #d4af37; transform: translateY(-1px); }
+.upm-footer-bottom { min-height: 70px; border-top: 1px solid rgba(255,255,255,0.08); padding: 0 24px; display: flex; align-items: center; justify-content: space-between; gap: 14px; color: #aebcda; }
+.upm-footer-bottom a { color: #c6d1e8; }
+
+.upm-talk-fab { position: fixed; right: 16px; bottom: 16px; z-index: 80; min-height: 54px; padding: 0 16px; border-radius: 16px; background: #0f2747; border: 1px solid rgba(255,255,255,0.15); box-shadow: 0 14px 34px rgba(212,175,55,0.2); display: inline-flex; align-items: center; gap: 10px; color: #fff; font-weight: 700; transition: transform 180ms ease, filter 180ms ease; }
+.upm-talk-fab:hover { transform: translateY(-2px); filter: brightness(1.06); }
+.upm-talk-fab-icon { width: 30px; height: 30px; border-radius: 999px; background: rgba(212,175,55,0.2); color: #d4af37; display: inline-flex; align-items: center; justify-content: center; }
+
+@media (max-width: 960px) {
+  .upm-contact-header { grid-template-columns: 1fr; justify-items: center; gap: 10px; padding: 10px 14px; }
+  .upm-contact-nav { gap: 12px; }
+  .upm-footer-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 24px; }
+}
+
+@media (max-width: 640px) {
+  .upm-contact-nav { display: none; }
+  .upm-contact-actions { width: 100%; justify-content: center; }
+  .upm-contact-hero { min-height: 76vh; }
+  .upm-contact-hero-content { min-height: calc(76vh - 78px); }
+  .upm-footer-grid { grid-template-columns: 1fr; }
+  .upm-footer-bottom { min-height: auto; padding: 14px 24px; flex-direction: column; align-items: flex-start; }
+}

@@ -1,0 +1,98 @@
+.public-action-btn {
+  position: relative;
+  overflow: hidden;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+  min-height: 44px;
+  padding: 0 18px;
+  border-radius: 14px;
+  border: 1px solid transparent;
+  text-decoration: none;
+  font-weight: 700;
+  letter-spacing: 0.01em;
+  backdrop-filter: blur(14px);
+  transition:
+    transform 220ms ease,
+    box-shadow 220ms ease,
+    background 220ms ease,
+    border-color 220ms ease,
+    color 220ms ease;
+}
+
+.public-action-btn::before {
+  content: "";
+  position: absolute;
+  inset: 1px;
+  border-radius: inherit;
+  background: linear-gradient(135deg, rgba(255, 255, 255, 0.22), rgba(255, 255, 255, 0));
+  opacity: 0.8;
+  pointer-events: none;
+}
+
+.public-action-btn:hover {
+  transform: translateY(-2px);
+}
+
+.public-action-btn:focus-visible {
+  outline: 2px solid rgba(191, 219, 254, 0.95);
+  outline-offset: 3px;
+}
+
+.public-action-btn.public-action-btn--assistant {
+  min-height: 44px;
+  padding: 0 18px;
+  border-radius: 14px;
+  background: rgba(255, 255, 255, 0.12);
+  border-color: rgba(148, 163, 184, 0.36);
+  box-shadow: 0 10px 24px rgba(15, 23, 42, 0.16);
+  color: #ffffff;
+}
+
+.public-action-btn.public-action-btn--assistant:hover {
+  background: rgba(255, 255, 255, 0.18);
+  box-shadow: 0 16px 32px rgba(15, 23, 42, 0.2);
+}
+
+.public-action-btn.public-action-btn--dashboard {
+  min-height: 44px;
+  padding: 0 18px;
+  border-radius: 14px;
+  background: linear-gradient(135deg, #6F9EC5, #216BA5);
+  border-color: rgba(191, 219, 254, 0.55);
+  box-shadow: 0 14px 30px rgba(33, 107, 165, 0.28);
+  color: #ffffff;
+}
+
+.public-action-btn.public-action-btn--dashboard:hover {
+  background: linear-gradient(135deg, #3D7DB3, #1B5C8E);
+  box-shadow: 0 18px 34px rgba(33, 107, 165, 0.34);
+}
+
+.public-action-btn.public-action-btn--dashboard-animated {
+  animation: publicDashboardPulse 2.8s ease-in-out infinite;
+}
+
+@keyframes publicDashboardPulse {
+  0%,
+  100% {
+    transform: translateY(0);
+    box-shadow: 0 14px 30px rgba(33, 107, 165, 0.26);
+  }
+
+  50% {
+    transform: translateY(-3px);
+    box-shadow: 0 22px 40px rgba(33, 107, 165, 0.38);
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .public-action-btn,
+  .public-action-btn:hover,
+  .public-action-btn--dashboard-animated {
+    animation: none;
+    transition: none;
+    transform: none;
+  }
+}
